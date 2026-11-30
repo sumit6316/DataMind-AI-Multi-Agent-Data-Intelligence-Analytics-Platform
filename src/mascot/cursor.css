@@ -1,0 +1,44 @@
+.mascot-cursor-bubble,
+.mascot-click-ripple {
+  position: fixed;
+  inset: 0 auto auto 0;
+  z-index: 4;
+  display: block;
+  width: 20px;
+  height: 20px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  pointer-events: none;
+  user-select: none;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.mascot-cursor-bubble {
+  border: 1px solid rgb(150 159 200 / 58%);
+  background:
+    radial-gradient(ellipse at 30% 22%, rgb(255 255 255 / 93%) 0 8%, transparent 22%),
+    radial-gradient(ellipse at 66% 74%, rgb(162 217 231 / 48%), transparent 51%),
+    conic-gradient(
+      from 24deg,
+      rgb(164 154 232 / 49%),
+      rgb(249 175 205 / 38%),
+      rgb(255 229 169 / 45%),
+      rgb(157 213 225 / 45%),
+      rgb(164 154 232 / 49%)
+    );
+  box-shadow:
+    inset -1px -2px 4px rgb(121 105 168 / 26%),
+    inset 1px 1px 2px rgb(255 255 255 / 74%);
+}
+
+.mascot-click-ripple {
+  border: 1px solid rgb(167 151 191 / 80%);
+}
+
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .mascot-cursor-bubble,
+  .mascot-click-ripple {
+    display: none;
+  }
+}

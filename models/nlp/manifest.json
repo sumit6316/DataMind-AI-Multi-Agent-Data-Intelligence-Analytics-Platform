@@ -1,0 +1,62 @@
+{
+  "embedding": {
+    "model": "Xenova/all-MiniLM-L6-v2",
+    "revision": "751bff37182d3f1213fa05d7196b954e230abad9",
+    "files": {
+      "config.json": {
+        "bytes": 650,
+        "gitBlob": "72147e4ff4426ebedbfa2146c4a0999def51a313"
+      },
+      "onnx/model_quantized.onnx": {
+        "bytes": 22972370,
+        "sha256": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1"
+      },
+      "special_tokens_map.json": {
+        "bytes": 125,
+        "gitBlob": "a8b3208c2884c4efb86e49300fdd3dc877220cdf"
+      },
+      "tokenizer.json": {
+        "bytes": 711661,
+        "gitBlob": "c17ed520ed8438736732a54957a69306b8822215"
+      },
+      "tokenizer_config.json": {
+        "bytes": 366,
+        "gitBlob": "37fca74771bc76a8e01178ce3a6055a0995f8093"
+      }
+    }
+  },
+  "translation": {
+    "model": "Xenova/m2m100_418M",
+    "revision": "9c374f0b7aca709787cea97b047bfbbd1559d177",
+    "files": {
+      "config.json": {
+        "bytes": 908,
+        "gitBlob": "4f466cf3049e59ef8bb5de9b67f4275fa8f7257a"
+      },
+      "generation_config.json": {
+        "bytes": 233,
+        "gitBlob": "434f8e78dc0d584e14d179bd47be7e329df86cb0"
+      },
+      "onnx/decoder_model_merged_quantized.onnx": {
+        "bytes": 344128178,
+        "sha256": "007654bcabb6cea6fd3bde34ce933137b431330b3755781145d7b6906270b45a"
+      },
+      "onnx/encoder_model_quantized.onnx": {
+        "bytes": 287856370,
+        "sha256": "13a94e354a9140764eb81102d77d3ec6952d796e6f113c651eeb3c3443da0386"
+      },
+      "special_tokens_map.json": {
+        "bytes": 1559,
+        "gitBlob": "57f8d1552234eca0ba0dfb591805015ccb69ce74"
+      },
+      "tokenizer.json": {
+        "bytes": 7988527,
+        "gitBlob": "cd68f923c35fc0da05d4bb83125bdcbe6ff9211b"
+      },
+      "tokenizer_config.json": {
+        "bytes": 1813,
+        "gitBlob": "b177ccaad20b2538951a05fcaf7093bd2b0a92b1"
+      }
+    }
+  }
+}

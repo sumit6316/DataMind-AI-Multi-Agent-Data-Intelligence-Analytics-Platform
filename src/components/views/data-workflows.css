@@ -1,0 +1,238 @@
+/* Hallmark · genre: modern-minimal · shape: app screen · theme: DataMind · scope: app · redesign: full */
+.data-workflow,
+.data-workflow * {
+  min-width: 0;
+}
+.data-workflow .analysis-toolbar,
+.data-workflow .analysis-card,
+.data-workflow .chart-ai {
+  border: 1px solid var(--dm-border);
+  background: var(--dm-surface);
+  border-radius: 15px;
+}
+.analysis-toolbar,
+.analysis-tools,
+.chart-footer {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.analysis-toolbar {
+  padding: 16px 20px;
+}
+.analysis-tools {
+  margin-left: auto;
+}
+.data-workflow .field {
+  display: grid;
+  gap: 6px;
+  font-size: 0.76rem;
+  font-weight: 620;
+  color: var(--dm-muted);
+}
+.data-workflow .field :is(input, select) {
+  color: var(--dm-ink);
+  font-weight: 480;
+  font-size: 0.86rem;
+  background: var(--dm-surface);
+  border: 1px solid var(--dm-border-strong);
+  border-radius: 8px;
+  min-height: 38px;
+  max-width: 100%;
+  padding: 7px 10px;
+}
+.analysis-toolbar .field {
+  max-width: 100%;
+}
+.analysis-toolbar select {
+  max-width: 25rem;
+}
+.analysis-primary,
+.analysis-secondary,
+.chart-ai button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 620;
+  cursor: pointer;
+}
+.analysis-primary {
+  background: var(--dm-button);
+  color: var(--dm-on-action);
+}
+.analysis-secondary {
+  color: var(--dm-ink);
+  border: 1px solid var(--dm-border-strong);
+  background: var(--dm-surface);
+}
+.chart-ai button {
+  background: var(--dm-ai-soft);
+  color: var(--dm-ai);
+}
+.analysis-secondary:disabled,
+.chart-ai button:disabled,
+.chart-kinds button:disabled {
+  background: var(--dm-surface-muted);
+  color: var(--dm-muted);
+  cursor: not-allowed;
+}
+.analysis-card {
+  padding: 22px;
+}
+.analysis-card h2 {
+  font-weight: 680;
+  font-size: 1.06rem;
+}
+.analysis-note,
+.chart-heading p {
+  font-size: 0.78rem;
+  color: var(--dm-muted);
+  margin-top: 4px;
+}
+.chart-ai {
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--dm-ai);
+}
+.chart-ai input {
+  flex: 1;
+  min-width: 0;
+  color: var(--dm-ink);
+  min-height: 38px;
+  background: transparent;
+  font-size: 0.88rem;
+}
+.studio-grid {
+  display: grid;
+  grid-template-columns: minmax(215px, 0.7fr) minmax(0, 1.7fr);
+  gap: 18px;
+  align-items: start;
+}
+.chart-controls {
+  display: grid;
+  gap: 14px;
+}
+.chart-kinds {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+}
+.chart-kinds button {
+  padding: 7px 3px;
+  border: 1px solid var(--dm-border);
+  border-radius: 6px;
+  font-size: 0.72rem;
+  text-transform: capitalize;
+}
+.chart-kinds button[aria-pressed='true'] {
+  background: var(--dm-success-soft);
+  color: var(--dm-primary);
+  border-color: var(--dm-primary);
+}
+.chart-extra {
+  border-top: 1px solid var(--dm-border);
+  padding-top: 12px;
+}
+.chart-extra summary {
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.chart-extra .field {
+  margin-top: 10px;
+}
+.chart-heading {
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--dm-border);
+  margin-bottom: 14px;
+}
+.chart-footer {
+  padding-top: 14px;
+  align-items: center;
+  border-top: 1px solid var(--dm-border);
+}
+.analysis-error {
+  color: var(--dm-danger);
+  border: 1px solid var(--dm-border);
+  background: var(--dm-danger-soft);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 0.85rem;
+}
+.data-workflow :is(.text-slate-600, .text-slate-500) {
+  color: var(--dm-muted);
+}
+.data-workflow .bg-slate-50 {
+  background: var(--dm-surface-muted);
+}
+.data-workflow table {
+  font-variant-numeric: tabular-nums;
+}
+.data-workflow th {
+  font-family: var(--font-sans);
+  font-weight: 650;
+}
+.data-workflow th,
+.data-workflow td {
+  vertical-align: middle;
+}
+.data-workflow label:has(input[type='file']):focus-within {
+  outline: 3px solid var(--dm-primary);
+  outline-offset: 3px;
+}
+.data-workflow label:has(input[type='file']) {
+  position: relative;
+  overflow: hidden;
+}
+.data-workflow label input[type='file'].hidden {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+@media (max-width: 900px) {
+  .studio-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .chart-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .chart-controls h2,
+  .chart-kinds {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 540px) {
+  .analysis-toolbar,
+  .analysis-card {
+    padding: 15px;
+  }
+  .analysis-tools {
+    margin-left: 0;
+  }
+  .analysis-toolbar .field {
+    flex-grow: 1;
+  }
+  .chart-ai {
+    flex-wrap: wrap;
+  }
+  .chart-ai input {
+    width: 70%;
+  }
+  .chart-ai button {
+    margin-left: auto;
+  }
+  .chart-controls {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

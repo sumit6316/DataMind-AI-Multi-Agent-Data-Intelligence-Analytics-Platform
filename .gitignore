@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+data/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+.venv/
+**/__pycache__/
+models/nlp/weights/
+.ruff_cache/

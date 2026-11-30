@@ -1,0 +1,6 @@
+{
+  "name": "DataMind",
+  "description": "DataMind — AI-Powered Multi-Agent Data Intelligence Platform. Your Data. Our Intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
